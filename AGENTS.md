@@ -7,3 +7,7 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Keep the project status current
+
+Whenever you change anything in this project, update [PROJECT_STATUS.md](PROJECT_STATUS.md) in the same task, before you finish. Edit the sections the change affects, including open work and verification, and refresh the "Last updated" date. Record only what was actually done and checked. Skip the update when nothing changed, such as when answering a question.
