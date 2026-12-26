@@ -25,10 +25,10 @@ The Next.js portfolio builds successfully. The homepage, Kitchen gallery, music 
 - [ ] Verify the current deployment on desktop and mobile. Check the Kitchen posters and X links, music playback and autoplay fallback, navigation, contact links and reduced-motion behavior.
 - [ ] If publishing Offscreen and Notes, review the personal details, images and essays before enabling them. Add GitHub and résumé links only if desired.
 
-## Local work outside the Next.js app
+## Repository work outside the Next.js app
 
-- **Water prototype** — The original WebGL water scene and light/dark toggle remain in [index.html](index.html), [styles.css](styles.css) and [water.js](water.js). Uncommitted edits add a floating cat on a lily pad, daytime and sleeping animations, and a speech bubble on click. The old static builder is retired.
-- **Playlist artwork** — The untracked `playlist-cover-art/` folder contains 266 images in `fav` and 13 in `old`. A ZIP copy is also present. The player uses [public/music/old/](public/music/old/) independently of this collection.
+- **Water prototype** — The original WebGL water scene and light/dark toggle remain in [index.html](index.html), [styles.css](styles.css) and [water.js](water.js). It includes a floating cat on a lily pad, daytime and sleeping animations, and a speech bubble on click. The old static builder is retired.
+- **Playlist artwork** — The `playlist-cover-art/` folder contains 266 images in `fav` and 13 in `old`. A ZIP copy is also present. The player uses [public/music/old/](public/music/old/) independently of this collection.
 
 ## Milestones
 
@@ -38,6 +38,7 @@ The Next.js portfolio builds successfully. The homepage, Kitchen gallery, music 
 | 27 Nov 2026 | Built portfolio v2 and the Kitchen gallery in Next.js (`86df448`). |
 | 28 Nov 2026 | Added the vinyl player and X links (`7728663`), then simplified the homepage and updated contact links (`6994253`). The local `origin/master` reference records the merge at `649f7fd`. |
 | 26 Dec 2026 | Created this status file and added a rule to [AGENTS.md](AGENTS.md) to update it with every project change. |
+| 26 Dec 2026 | Committed the water prototype cat and the playlist artwork collection. |
 
 ## Verification
 
