@@ -1,7 +1,7 @@
 import { siteConfig } from "@/config/site";
 import { BackgroundParticles } from "@/components/BackgroundParticles";
 
-// Isolated, asset-replaceable interpretation of the charcoal grid / star-field reference.
+// The moving white dots are constant across versions (see AGENTS.md). The colour behind them can change.
 export function PortfolioBackground() {
   return (
     <div className="portfolio-background" aria-hidden="true">
@@ -11,11 +11,7 @@ export function PortfolioBackground() {
           style={{ backgroundImage: `url(${siteConfig.backgroundAsset})` }}
         />
       ) : (
-        <>
-          <div className="background-grid" />
-          <BackgroundParticles />
-          <div className="background-grain" />
-        </>
+        <BackgroundParticles />
       )}
     </div>
   );

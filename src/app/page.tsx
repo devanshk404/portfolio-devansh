@@ -1,3 +1,4 @@
+import { Fragment } from "react";
 import Link from "next/link";
 import { ArrowUpRight } from "lucide-react";
 import { siteContent } from "@/data/siteContent";
@@ -21,11 +22,15 @@ export default function Home() {
         <div className="hero-layout">
           <div className="hero-copy">
             <h1 id="hero-title">
-              {siteContent.hero.headline.split(/(looking)/).map((part, index) =>
-                part === "looking" ? (
-                  <span className="hero-highlight" key={index}>{part}</span>
-                ) : part,
-              )}
+              {siteContent.hero.headline.split(" ").map((word, index) => (
+                <Fragment key={index}>
+                  <span
+                    className={`hero-word${word === "looking" ? " hero-highlight" : ""}`}
+                  >
+                    {word}
+                  </span>{" "}
+                </Fragment>
+              ))}
             </h1>
             <div className="hero-bottom">
               <p className="hero-intro">{siteContent.hero.intro}</p>

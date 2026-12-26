@@ -17,15 +17,16 @@ export function Portrait() {
   return (
     <div className="hero-portrait-wrap">
       <figure className="hero-portrait">
-        <div className="portrait-tape" aria-hidden="true" />
-        <Image
-          src={siteConfig.portrait}
-          alt="An astronaut riding a horse"
-          width={1024}
-          height={1003}
-          priority
-          sizes="(max-width: 700px) 180px, 260px"
-        />
+        <div className="hero-portrait-art">
+          <Image
+            src={siteConfig.portrait}
+            alt="An astronaut riding a horse"
+            width={1024}
+            height={1003}
+            priority
+            sizes="(max-width: 600px) 100vw, 45vw"
+          />
+        </div>
         <figcaption>
           <span>{siteConfig.name.toUpperCase()}</span>
           <span className="eyebrow">wasting time efficiently</span>

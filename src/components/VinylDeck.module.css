@@ -272,7 +272,7 @@
   background: var(--accent);
   box-shadow:
     0 0 0 2px #0f1113,
-    0 0 9px #d4ff2460;
+    0 0 9px var(--accent);
 }
 
 .chassis,

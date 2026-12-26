@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
-import "@fontsource-variable/dm-sans";
-import "@fontsource-variable/space-grotesk";
+import "@fontsource-variable/jost";
+import "@fontsource/londrina-solid/400.css";
+import "@fontsource/londrina-solid/900.css";
 import "./globals.css";
 import { Header } from "@/components/Header";
 import { Contact } from "@/components/Contact";

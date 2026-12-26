@@ -23,9 +23,9 @@ export default async function OpenGraphImage() {
         display: "flex",
         flexDirection: "column",
         justifyContent: "space-between",
-        background: "#030407",
+        background: "#c4261d",
         padding: "64px",
-        color: "#f3f4ef",
+        color: "#fff8f0",
         fontFamily: "Geist",
       }}
     >
@@ -36,10 +36,10 @@ export default async function OpenGraphImage() {
           fontSize: 23,
         }}
       >
-        <span style={{ background: "#1558c9", padding: "8px 16px" }}>
+        <span style={{ background: "#150b09", padding: "8px 16px" }}>
           devansh /
         </span>
-        <span style={{ color: "#d4ff24" }}>
+        <span style={{ color: "#fff8f0" }}>
           BASED IN INDIA / BUILT FOR THE INTERNET
         </span>
       </div>
@@ -54,7 +54,7 @@ export default async function OpenGraphImage() {
       >
         <span>Studied engineering.</span>
         <span>Ended up making things</span>
-        <span style={{ color: "#d4ff24" }}>for the internet.</span>
+        <span style={{ color: "#150b09" }}>for the internet.</span>
       </div>
       <span style={{ fontSize: 23 }}>
         CREATIVE STRATEGY / SOCIAL & GROWTH / STORYTELLING

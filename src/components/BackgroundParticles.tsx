@@ -50,7 +50,7 @@ export function BackgroundParticles() {
         turnIn: 1 + Math.random() * 5,
         speed: 7 + Math.random() * 11,
         radius: 0.8 + Math.random() * 0.9,
-        opacity: 0.24 + Math.random() * 0.28,
+        opacity: 0.45 + Math.random() * 0.35,
       };
     }
 
@@ -97,10 +97,10 @@ export function BackgroundParticles() {
           .sort((a, b) => a.distance - b.distance)
           .slice(0, MAX_CONNECTIONS);
 
-        context.lineWidth = 0.65;
+        context.lineWidth = 0.9;
         for (const { dot, distance } of nearby) {
           const strength = 1 - distance / CONNECTION_RADIUS;
-          context.strokeStyle = `rgba(160, 187, 244, ${strength * strength * 0.24 * cursorOpacity})`;
+          context.strokeStyle = `rgba(255, 248, 240, ${strength * 0.75 * cursorOpacity})`;
           context.beginPath();
           context.moveTo(dot.x, dot.y);
           context.lineTo(cursor.x, cursor.y);
@@ -118,7 +118,7 @@ export function BackgroundParticles() {
                     CONNECTION_RADIUS,
               ) * cursorOpacity
             : 0;
-        context.fillStyle = `rgba(243, 244, 239, ${dot.opacity + proximity * 0.24})`;
+        context.fillStyle = `rgba(255, 248, 240, ${dot.opacity + proximity * 0.24})`;
         context.beginPath();
         context.arc(dot.x, dot.y, dot.radius + proximity * 0.3, 0, Math.PI * 2);
         context.fill();
