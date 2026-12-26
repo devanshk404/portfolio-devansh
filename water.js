@@ -265,8 +265,11 @@ const locations = {
 };
 
 const toggle = document.querySelector(".theme-toggle");
+const catFloat = document.querySelector(".cat-float");
+const catBubble = document.querySelector(".cat-bubble");
 let themeTarget = document.body.dataset.theme === "dark" ? 1 : 0;
 let themeValue = themeTarget;
+let catBubbleTimer = 0;
 
 gl.bindBuffer(gl.ARRAY_BUFFER, positionBuffer);
 gl.bufferData(
@@ -360,6 +363,16 @@ toggle.addEventListener("click", () => {
   document.body.dataset.theme = nextTheme;
   toggle.setAttribute("aria-label", nextTheme === "cyan" ? "Switch to dark water mode" : "Switch to cyan water mode");
   themeTarget = nextTheme === "dark" ? 1 : 0;
+});
+
+catFloat.addEventListener("click", () => {
+  window.clearTimeout(catBubbleTimer);
+  catBubble.textContent = "fuck off";
+  catFloat.classList.add("is-speaking");
+  catBubbleTimer = window.setTimeout(() => {
+    catFloat.classList.remove("is-speaking");
+    catBubble.textContent = "";
+  }, 1800);
 });
 
 resize();

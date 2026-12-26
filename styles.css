@@ -64,7 +64,7 @@ body[data-theme="dark"] .scene::after {
   position: fixed;
   top: 24px;
   right: 24px;
-  z-index: 2;
+  z-index: 3;
   width: 58px;
   height: 34px;
   padding: 0;
@@ -107,6 +107,385 @@ body[data-theme="dark"] .scene::after {
     box-shadow 280ms ease;
 }
 
+.cat-float {
+  position: fixed;
+  left: min(10vw, 120px);
+  bottom: clamp(58px, 14vh, 140px);
+  z-index: 2;
+  width: clamp(178px, 24vw, 292px);
+  aspect-ratio: 260 / 210;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: #153628;
+  cursor: pointer;
+  filter: drop-shadow(0 28px 28px rgba(0, 36, 40, 0.24));
+  transform-origin: 50% 72%;
+  animation: raft-drift 7.2s ease-in-out infinite;
+  -webkit-tap-highlight-color: transparent;
+}
+
+.cat-float:focus-visible {
+  outline: 2px solid rgba(255, 203, 92, 0.95);
+  outline-offset: 6px;
+  border-radius: 22px;
+}
+
+.cat-float:hover {
+  animation-duration: 5.4s;
+}
+
+.cat-scene {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+}
+
+.cat-bubble {
+  position: absolute;
+  left: 54%;
+  bottom: 74%;
+  z-index: 2;
+  min-width: 84px;
+  padding: 8px 10px;
+  border: 1px solid rgba(39, 48, 27, 0.12);
+  border-radius: 12px 12px 12px 4px;
+  background: rgba(255, 248, 220, 0.94);
+  box-shadow: 0 12px 28px rgba(0, 31, 31, 0.2);
+  color: #263015;
+  font-size: 13px;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: 0;
+  opacity: 0;
+  pointer-events: none;
+  transform: translate(-50%, 10px) scale(0.92);
+}
+
+.cat-bubble::after {
+  content: "";
+  position: absolute;
+  left: 16px;
+  bottom: -7px;
+  width: 14px;
+  height: 14px;
+  background: inherit;
+  transform: rotate(45deg);
+}
+
+.cat-float.is-speaking .cat-bubble {
+  opacity: 1;
+  transform: translate(-50%, 0) scale(1);
+  transition:
+    opacity 120ms ease,
+    transform 180ms cubic-bezier(0.2, 1.2, 0.3, 1);
+}
+
+.lily-pad {
+  transform-origin: 50% 74%;
+  animation: pad-bob 4.6s ease-in-out infinite;
+}
+
+.pad-shadow {
+  fill: rgba(0, 27, 28, 0.28);
+}
+
+.pad-leaf {
+  fill: url("#leafGlow");
+  stroke: rgba(203, 255, 183, 0.44);
+  stroke-width: 2;
+}
+
+.pad-notch {
+  fill: rgba(16, 80, 42, 0.75);
+}
+
+.pad-vein {
+  fill: none;
+  stroke: rgba(198, 255, 179, 0.5);
+  stroke-linecap: round;
+  stroke-width: 2;
+}
+
+.pad-vein.main {
+  stroke-width: 2.6;
+}
+
+.pad-vein.small {
+  opacity: 0.7;
+}
+
+.cat {
+  transform-origin: 50% 74%;
+  transition:
+    opacity 420ms ease,
+    transform 520ms ease;
+}
+
+.cat-day {
+  animation: cat-sit 3.8s ease-in-out infinite;
+}
+
+.cat-night {
+  opacity: 0;
+  transform: translateY(7px) rotate(-5deg) scale(0.97);
+  pointer-events: none;
+}
+
+body[data-theme="dark"] .cat-day {
+  opacity: 0;
+  transform: translateY(10px) rotate(-7deg) scale(0.94);
+}
+
+body[data-theme="dark"] .cat-night {
+  opacity: 1;
+  transform: translateY(0) rotate(0deg) scale(1);
+}
+
+body[data-theme="dark"] .cat-float {
+  filter:
+    drop-shadow(0 24px 24px rgba(0, 0, 0, 0.38))
+    drop-shadow(0 0 14px rgba(136, 226, 241, 0.12));
+}
+
+body[data-theme="dark"] .pad-leaf {
+  filter: brightness(0.78) saturate(0.82);
+}
+
+.cat-body,
+.cat-head,
+.cat-ear,
+.cat-tail,
+.sleep-body,
+.sleep-head,
+.sleep-ear,
+.sleep-tail {
+  fill: url("#catFur");
+  stroke: rgba(80, 43, 26, 0.82);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+
+.cat-chest {
+  fill: #fff1cf;
+  opacity: 0.88;
+}
+
+.cat-tail,
+.sleep-tail {
+  fill: none;
+  stroke-width: 14;
+}
+
+.cat-stripe {
+  fill: none;
+  stroke: rgba(121, 62, 28, 0.75);
+  stroke-linecap: round;
+  stroke-width: 4;
+}
+
+.eye,
+.nose,
+.mouth,
+.whisker,
+.gaze,
+.sleep-eye,
+.sleep-paw {
+  fill: none;
+  stroke: #3b2115;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+
+.nose {
+  fill: #7b3a2e;
+  stroke-width: 2;
+}
+
+.whisker {
+  stroke-width: 2;
+  opacity: 0.82;
+}
+
+.paw {
+  fill: #e7a15f;
+  stroke: rgba(80, 43, 26, 0.72);
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 4;
+}
+
+.tongue,
+.sleep-mouth {
+  fill: #ee7e74;
+  stroke: #743326;
+  stroke-width: 3;
+}
+
+.paw-lick {
+  transform-origin: 102px 145px;
+  animation: lick-paw 4.8s ease-in-out infinite;
+}
+
+.tongue {
+  opacity: 0;
+  animation: tongue-flick 4.8s ease-in-out infinite;
+}
+
+.water-look {
+  transform-origin: 152px 134px;
+  animation: look-down 6.4s ease-in-out infinite;
+}
+
+.cat-face {
+  transform-origin: 130px 92px;
+  animation: scan-water 6.4s ease-in-out infinite;
+}
+
+.sleep-body,
+.sleep-head {
+  fill: #d68a45;
+}
+
+.sleep-mouth {
+  transform-origin: 119px 139px;
+  animation: sleepy-yawn 7.6s ease-in-out infinite;
+}
+
+.sleep-zs {
+  fill: rgba(197, 241, 248, 0.88);
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+  font-size: 24px;
+  font-weight: 800;
+  opacity: 0;
+  animation: dream-z 4.8s ease-in-out infinite;
+}
+
+.sleep-zs text:nth-child(2) {
+  animation-delay: 0.35s;
+}
+
+.sleep-zs text:nth-child(3) {
+  animation-delay: 0.7s;
+}
+
+@keyframes raft-drift {
+  0%,
+  100% {
+    transform: translate3d(0, 0, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translate3d(12px, -13px, 0) rotate(1.8deg);
+  }
+}
+
+@keyframes pad-bob {
+  0%,
+  100% {
+    transform: translateY(0) scaleX(1);
+  }
+  50% {
+    transform: translateY(5px) scaleX(1.018);
+  }
+}
+
+@keyframes cat-sit {
+  0%,
+  100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-3px);
+  }
+}
+
+@keyframes lick-paw {
+  0%,
+  28%,
+  68%,
+  100% {
+    transform: rotate(0deg) translateY(0);
+  }
+  40%,
+  52% {
+    transform: rotate(-9deg) translateY(-10px);
+  }
+}
+
+@keyframes tongue-flick {
+  0%,
+  34%,
+  48%,
+  56%,
+  100% {
+    opacity: 0;
+    transform: scaleY(0.65);
+  }
+  40%,
+  52% {
+    opacity: 1;
+    transform: scaleY(1);
+  }
+}
+
+@keyframes look-down {
+  0%,
+  42%,
+  100% {
+    transform: rotate(0deg);
+  }
+  58%,
+  78% {
+    transform: rotate(6deg);
+  }
+}
+
+@keyframes scan-water {
+  0%,
+  44%,
+  100% {
+    transform: translateX(0);
+  }
+  62%,
+  78% {
+    transform: translate(4px, 2px);
+  }
+}
+
+@keyframes sleepy-yawn {
+  0%,
+  12%,
+  58%,
+  100% {
+    transform: scale(0.5);
+    opacity: 0.65;
+  }
+  24%,
+  36% {
+    transform: scale(1.22);
+    opacity: 1;
+  }
+}
+
+@keyframes dream-z {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.72);
+  }
+  28% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-24px) scale(1.05);
+  }
+}
+
 body[data-theme="dark"] .theme-toggle {
   border-color: rgba(156, 214, 224, 0.22);
   background: rgba(3, 8, 10, 0.42);
@@ -127,5 +506,40 @@ body[data-theme="dark"] .toggle-thumb {
   .theme-toggle {
     top: 18px;
     right: 18px;
+  }
+
+  .cat-float {
+    left: 50%;
+    bottom: 74px;
+    width: min(72vw, 236px);
+    transform: translateX(-50%);
+    animation-name: raft-drift-mobile;
+  }
+
+  .cat-bubble {
+    left: 52%;
+    bottom: 78%;
+    font-size: 12px;
+  }
+}
+
+@keyframes raft-drift-mobile {
+  0%,
+  100% {
+    transform: translateX(-50%) translate3d(0, 0, 0) rotate(-1deg);
+  }
+  50% {
+    transform: translateX(-50%) translate3d(8px, -10px, 0) rotate(1.6deg);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.001ms !important;
   }
 }
