@@ -28,7 +28,6 @@ export function Portrait() {
           />
         </div>
         <figcaption>
-          <span>{siteConfig.name.toUpperCase()}</span>
           <span className="eyebrow">wasting time efficiently</span>
         </figcaption>
       </figure>

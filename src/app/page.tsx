@@ -25,7 +25,7 @@ export default function Home() {
               {siteContent.hero.headline.split(" ").map((word, index) => (
                 <Fragment key={index}>
                   <span
-                    className={`hero-word${word === "looking" ? " hero-highlight" : ""}`}
+                    className={`hero-word${word === siteContent.hero.headlineHighlight ? " hero-highlight" : ""}`}
                   >
                     {word}
                   </span>{" "}

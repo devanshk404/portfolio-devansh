@@ -2,9 +2,47 @@ export type KitchenVideo = {
   postUrl: string;
   title?: string;
   poster?: string;
+  /** Show on /kitchen but leave out of the homepage carousel. */
+  viewAllOnly?: boolean;
 };
 
 export const kitchenVideos: readonly KitchenVideo[] = [
+  {
+    postUrl: "https://x.com/devanshk404/status/2136808747192471915",
+    title: "The man who put the wild in the wild west",
+    poster: "https://pbs.twimg.com/amplify_video_thumb/2136808625285042176/img/NbTEL6EGXmwY0QfJ.jpg",
+    viewAllOnly: true,
+  },
+  {
+    postUrl: "https://x.com/devanshk404/status/2135717828468810217",
+    title: "Before AI, there was Daft Punk",
+    poster: "https://pbs.twimg.com/amplify_video_thumb/2135717684457390080/img/gkCb8cfK0bVYFgji.jpg",
+    viewAllOnly: true,
+  },
+  {
+    postUrl: "https://x.com/devanshk404/status/2134972044374855774",
+    title: "The less I know, the better",
+    poster: "https://pbs.twimg.com/amplify_video_thumb/2134971918256427008/img/lZRTdkVdR-KBS0qu.jpg",
+    viewAllOnly: true,
+  },
+  {
+    postUrl: "https://x.com/devanshk404/status/2134596869955457294",
+    title: "The perfect song for Dune",
+    poster: "https://pbs.twimg.com/amplify_video_thumb/2134594635700006912/img/DZ3a8LmO2QzxI64c.jpg",
+    viewAllOnly: true,
+  },
+  {
+    postUrl: "https://x.com/devanshk404/status/2134211340676075843",
+    title: "Aura you can feel from miles away",
+    poster: "https://pbs.twimg.com/amplify_video_thumb/2134211256034930688/img/s6De5OU01CywMMAr.jpg",
+    viewAllOnly: true,
+  },
+  {
+    postUrl: "https://x.com/devanshk404/status/2133490692647498166",
+    title: "A video for @swishdotcash",
+    poster: "https://pbs.twimg.com/amplify_video_thumb/2133265368731066368/img/BqhmZ3YLYsOWsMid.jpg",
+    viewAllOnly: true,
+  },
   {
     postUrl: "https://x.com/SuperteamEarn/status/2108178225910481213",
     title: "What’s live on Earn",

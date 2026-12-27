@@ -290,8 +290,8 @@ p {
   padding-block: clamp(20px, 3vw, 44px) clamp(56px, 6vw, 84px);
 }
 .hero h1 {
-  /* Sized so the longest word, "binge-watch.", fits its column on one line. */
-  font-size: clamp(48px, 9.6vw, 142px);
+  /* Words never break, so check the longest one still fits if the headline or size changes. */
+  font-size: clamp(48px, 9vw, 133px);
   line-height: 0.87;
   text-wrap: wrap;
 }
@@ -407,7 +407,7 @@ p {
 /* Work: a row of black slabs, no two cut alike. */
 .brand-strip {
   display: grid;
-  grid-template-columns: auto repeat(4, minmax(0, 1fr));
+  grid-template-columns: auto repeat(3, minmax(0, 1fr));
   align-items: center;
   gap: 12px;
 }
@@ -432,10 +432,6 @@ p {
 .brand-strip > a:nth-of-type(3) {
   min-height: 84px;
   clip-path: polygon(0 0, 98% 8%, 100% 100%, 1% 90%);
-}
-.brand-strip > a:nth-of-type(4) {
-  min-height: 104px;
-  clip-path: polygon(1% 10%, 100% 0, 97% 95%, 0 100%);
 }
 .brand-strip > a:hover,
 .brand-strip > a:focus-visible {
@@ -932,7 +928,7 @@ li:nth-child(3n) > .kitchen-video {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
   .brand-strip {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
   .brand-strip > .eyebrow {
     grid-column: 1 / -1;
@@ -995,6 +991,12 @@ li:nth-child(3n) > .kitchen-video {
   }
 }
 @media (max-width: 600px) {
+  .brand-strip {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .brand-strip > a:first-of-type {
+    grid-column: 1 / -1;
+  }
   html {
     scroll-padding-top: 90px;
   }
