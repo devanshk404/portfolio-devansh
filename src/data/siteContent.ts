@@ -19,7 +19,6 @@ export const siteContent = {
   },
   brands: [
     { name: "Superteam Earn", href: "https://x.com/SuperteamEarn" },
-    { name: "CoinDCX", href: "https://x.com/CoinDCX" },
     {
       name: "One Hand Clap",
       href: "https://www.instagram.com/one.hand.clap/",
@@ -28,8 +27,8 @@ export const siteContent = {
   ],
   hero: {
     eyebrow: "DEVANSH KAUSHIK / A WORK IN CURIOSITY",
-    headline: "Currently looking for my next binge-watch.",
-    intro: "In the meantime, I make things for the internet.",
+    headline: "Making, breaking, consuming the internet.",
+    intro: "Usually looking for something good to watch.",
     disciplines: [
       "Creative writing",
       "Social Media",

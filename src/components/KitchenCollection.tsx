@@ -6,6 +6,7 @@ import { ArrowRight, Play } from "lucide-react";
 import { kitchenVideos, type KitchenVideo } from "@/data/kitchenVideos";
 import { notifyKitchenVideoIntent } from "@/lib/mediaPlayback";
 
+const carouselVideos = kitchenVideos.filter((video) => !video.viewAllOnly);
 const pageSize = 6;
 const carouselSpeed = 40; // Pixels per second.
 
@@ -51,7 +52,7 @@ function KitchenCarousel() {
     const track = trackRef.current;
     if (!track) return;
     const first = track.firstElementChild;
-    const duplicate = track.children.item(kitchenVideos.length);
+    const duplicate = track.children.item(carouselVideos.length);
     if (!first || !duplicate) return;
 
     const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -125,12 +126,12 @@ function KitchenCarousel() {
 
   return (
     <ul ref={trackRef} className="kitchen-carousel" aria-label="Kitchen videos">
-      {kitchenVideos.map((video) => (
+      {carouselVideos.map((video) => (
         <li key={video.postUrl}>
           <VideoCard video={video} />
         </li>
       ))}
-      {kitchenVideos.slice(0, 3).map((video) => (
+      {carouselVideos.slice(0, 3).map((video) => (
         <li key={`duplicate-${video.postUrl}`} aria-hidden="true">
           <VideoCard video={video} duplicate />
         </li>

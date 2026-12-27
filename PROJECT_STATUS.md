@@ -1,6 +1,6 @@
 # Devansh Kaushik portfolio — project status
 
-**Last updated 26 December 2026** · Portfolio v2 · `codex/portfolio-version_2` at `6994253`
+**Last updated 27 December 2026** · Portfolio v2 · `codex/portfolio-version_2`
 
 The Next.js portfolio builds successfully. The homepage, Kitchen gallery, music player and contact links are in place. All eight case studies are still drafts and can be opened directly by URL. The production URL is unset, and the live deployment has not been verified.
 
@@ -10,8 +10,8 @@ The Next.js portfolio builds successfully. The homepage, Kitchen gallery, music 
 | --- | --- |
 | Homepage | Responsive hero with an astronaut-on-horse illustration and a “Say hi” sticker that flips to a GIF. The page uses a dark grid, animated particles, grain and section reveals. |
 | Navigation | Desktop links highlight the active section. The mobile menu supports Escape and returns focus to its button. A skip link and reduced-motion support are included. |
-| Work and experience | The Work link jumps to a strip linking to Superteam Earn, CoinDCX, One Hand Clap and VORLD. The page lists three capabilities and roles at Superteam Earn, VORLD and One Hand Clap. CoinDCX work is credited under One Hand Clap. |
-| Kitchen | A scrolling homepage carousel and the full gallery at `/kitchen` share [seven Superteam Earn videos](src/data/kitchenVideos.ts). Poster cards open the original X posts and pause the site music. |
+| Work and experience | The Work link jumps to a strip linking to Superteam Earn, One Hand Clap and VORLD. The page lists three capabilities and roles at Superteam Earn, VORLD and One Hand Clap. CoinDCX work is credited under One Hand Clap. |
+| Kitchen | The scrolling homepage carousel shows seven Superteam Earn videos. The full gallery at `/kitchen` adds six from Devansh’s own X account, for 13 in total. Both read from [one list](src/data/kitchenVideos.ts). Poster cards open the original X posts and pause the site music. |
 | Music | The vinyl intro leads into a navbar player with artwork, play/pause, previous, next and mute controls. [Nine local tracks](src/config/recordAudio.ts) have matching covers. Playback starts with a random selection and offers an “Enable music” button if the browser blocks autoplay. |
 | Contact | The shared footer links to email, X, LinkedIn and Telegram. Optional GitHub and résumé links are empty and hidden. |
 | Case studies | Eight static `/work/<slug>` pages include draft notices and next-project navigation. The current homepage omits the case-study grid. |
@@ -39,8 +39,11 @@ The Next.js portfolio builds successfully. The homepage, Kitchen gallery, music 
 | 28 Nov 2026 | Added the vinyl player and X links (`7728663`), then simplified the homepage and updated contact links (`6994253`). The local `origin/master` reference records the merge at `649f7fd`. |
 | 26 Dec 2026 | Created this status file and added a rule to [AGENTS.md](AGENTS.md) to update it with every project change. |
 | 26 Dec 2026 | Committed the water prototype cat and the playlist artwork collection. |
+| 27 Dec 2026 | Matched V3’s content: new headline and intro line, six extra videos on `/kitchen`, and no CoinDCX in the Work(ing/ed) strip. |
 
 ## Verification
+
+On 27 December 2026, lint, type checks and the production build passed after the content update, and the homepage was checked in headless Chrome screenshots at phone, tablet and desktop widths.
 
 On 26 December 2026, `npm run lint`, `npm run typecheck` and `npm run build` all passed locally. The build generated the homepage, Kitchen and all eight case-study pages. This check did not exercise browser interactions or external services.
 

@@ -21,8 +21,8 @@ export default function Home() {
         <div className="hero-layout">
           <div className="hero-copy">
             <h1 id="hero-title">
-              {siteContent.hero.headline.split(/(looking)/).map((part, index) =>
-                part === "looking" ? (
+              {siteContent.hero.headline.split(/(breaking)/).map((part, index) =>
+                part === "breaking" ? (
                   <span className="hero-highlight" key={index}>{part}</span>
                 ) : part,
               )}

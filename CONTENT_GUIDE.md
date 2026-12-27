@@ -90,7 +90,7 @@ Before all this: the engineering background is part of the site's narrative. Add
 
 ## Kitchen videos from X
 
-Add a `postUrl` to `kitchenVideos` to update the homepage carousel and `/kitchen` together. Array order controls display order. Add a short `title` when available.
+Add a `postUrl` to `kitchenVideos` to update the homepage carousel and `/kitchen` together. Array order controls display order. Set `viewAllOnly: true` to show a video on `/kitchen` but not in the homepage carousel. Add a short `title` when available.
 
 Set the optional `poster` to the video’s preview image. The thumbnail’s play control opens the original X post in a new tab.
 
